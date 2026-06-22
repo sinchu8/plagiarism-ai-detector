@@ -1,0 +1,7 @@
+Flask
+PyPDF2
+scikit-learn
+numpy
+google-generativeai
+python-dotenv
+requests
